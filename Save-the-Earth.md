@@ -1,0 +1,1 @@
+Click on the Earth to prolong its survival (atmosphere?) Each click could give the earth another second added to its lifespan and the upgrades you would buy keep pushing out the eventual demise of the planet. 
