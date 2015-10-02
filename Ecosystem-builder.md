@@ -1,0 +1,1 @@
+Click to produce algae, with enough algae you can get maeflies, from maeflies you get fish, from fish you get eagles, from eagles you get bears, etc.. really a never ending chain of things eating things. 
