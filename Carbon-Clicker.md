@@ -1,0 +1,1 @@
+You can click to make diamonds out of the carbon in the air, and do other things too.
