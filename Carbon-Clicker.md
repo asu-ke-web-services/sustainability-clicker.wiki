@@ -4,3 +4,16 @@ Decommission Coal power plants, plant trees, etc.
 
 More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 
+
+
+## Store
+
+## Upgrades
+
+## Achievements
+
+## Shadow Achievements
+
+## Quotes
+
+Format: _Condition_ - _Text_ - _Effect_
