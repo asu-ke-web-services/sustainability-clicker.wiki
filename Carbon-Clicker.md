@@ -21,7 +21,7 @@ A: What if we used our own units, "you have 2,310 carbons'?
 ## Upgrades
 - African Swallow upgrade - Tie Carbon Sponges to trained African Swallow birds - 2x Carbon Sponges
 - R&D grant from Dyson - Now with twice the suction! - 2x Air Vacuums
-- Nano technology - Smaller, faster, harder, stronger - multiplier +10%
+- Nano technology - It makes everything smaller, faster, harder and stronger! - multiplier +10%
 
 ## Achievements
 - Collect 1,000 Carbons: Hey thats enough to make one charcoal brick!  
