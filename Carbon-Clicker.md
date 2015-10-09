@@ -8,6 +8,8 @@ So, carbon from the air (CO_2) becomes diamonds? Or should we say something like
 
 ## Store
 
+- Air Vacuums - takes CO_2 from the air and turns it into lint.
+
 ## Upgrades
 
 ## Achievements
