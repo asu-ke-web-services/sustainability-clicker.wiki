@@ -4,11 +4,16 @@ Decommission Coal power plants, plant trees, make things out of carbon fiber tha
 
 More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 
-So, carbon from the air (CO_2) becomes diamonds? Or should we say something like "Pounds of CO_2 reduced"?
+Q: So, carbon from the air (CO_2) becomes diamonds? Or should we say something like "Pounds of CO_2 reduced"?
+A: What if we used our own units, "you have 2,310 carbons'?
 
 ## Store
-
+- Fist fulls of Carbon - Just reach up into the air and grab the carbon right out of it.
 - Air Vacuums - takes CO_2 from the air and turns it into lint.
+- Trees - yeah just trees, they do a good job at this. 
+- Carbon Sponge - Wave this around a bit and it will soak up the carbon.
+- Carbon Credits - Pay someone else to do this for you.
+- Ware a Carbon Filter Mask - Its either this or stop breathing, people contribute too! 
 
 ## Upgrades
 
