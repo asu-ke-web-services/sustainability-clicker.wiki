@@ -5,7 +5,7 @@ Decommission Coal power plants, plant trees, make things out of carbon fiber tha
 More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 
 Q: So, carbon from the air (CO_2) becomes diamonds? Or should we say something like "Pounds of CO_2 reduced"?
-A: What if we used our own units, "you have 2,310 carbons'?
+A: Starts with Molecules, then Moles, then pounds, etc
 
 ## Store
 - Fist fulls of Carbon - Just reach up into the air and grab the carbon right out of it.
