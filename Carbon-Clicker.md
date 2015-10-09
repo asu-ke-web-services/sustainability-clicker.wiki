@@ -13,11 +13,15 @@ A: What if we used our own units, "you have 2,310 carbons'?
 - Trees - yeah just trees, they do a good job at this. 
 - Carbon Sponge - Wave this around a bit and it will soak up the carbon.
 - Carbon Credits - Pay someone else to do this for you.
-- Wear a Carbon Filter Mask - Its either this or stop breathing, people contribute too! 
+- Wear a Carbon Filter Mask - Its either this or stop breathing, people contribute too!
+- Weaponized Mr. Clean scrubby bubbles
+- Magic - Prest-o Change-o! Turns Carbon into kittens.
+ 
 
 ## Upgrades
-- African Swallow upgrade - Tie Carbon Sponges to trained African Swallow birds (2x Carbon Sponges)
-- R&D grant from Dyson - Now with twice the suction! (2x Air Vacuums)
+- African Swallow upgrade - Tie Carbon Sponges to trained African Swallow birds - 2x Carbon Sponges
+- R&D grant from Dyson - Now with twice the suction! - 2x Air Vacuums
+- Nano technology - Smaller, faster, harder, stronger - multiplier +10%
 
 ## Achievements
 - Collect 1,000 Carbons: Hey thats enough to make one charcoal brick!  
