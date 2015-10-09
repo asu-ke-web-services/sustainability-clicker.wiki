@@ -18,6 +18,7 @@ More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 - Weaponized Mr. Clean scrubby bubbles
 - Magicians - Prest-o Change-o! Turns Carbon into bunnies.
 - Carbon Gun - Shoot that carbon out of the sky into space!
+- Cyanobacteria - Carbon eating Algae - set it loose in the oceans! 
 
 
 ## Upgrades
