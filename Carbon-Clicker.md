@@ -16,6 +16,9 @@ A: What if we used our own units, "you have 2,310 carbons'?
 - Ware a Carbon Filter Mask - Its either this or stop breathing, people contribute too! 
 
 ## Upgrades
+- African Swallow upgrade - Tie Carbon Sponges to trained African Swallow birds (2x Carbon Sponges)
+- Collect 1,000 Carbons: Hey thats enough to make one charcoal brick!  
+- Collect 1mil Carbons: Start making diamonds from all the carbon you've collected
 
 ## Achievements
 
