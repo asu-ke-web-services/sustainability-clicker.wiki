@@ -25,8 +25,8 @@ More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 - R&D grant from Dyson - Now with twice the suction! - 2x Air Vacuums
 - Nano technology - It makes everything smaller, faster, harder and stronger! - multiplier +10%
 - GMO trees - Science FTW! - 2x Trees
-- Carbon Sticky Gloves - Like Goalie gloves, but for catching Carbon! - x2 Fist fulls of Carbon
-- 
+- Carbon Sticky Gloves - Like Goalie gloves, but for catching Carbon! - x2 Fists
+
 
 ## Achievements
 - Collect 1,000 Carbons: Hey thats enough to make one charcoal brick!  
