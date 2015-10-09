@@ -4,7 +4,7 @@ Decommission Coal power plants, plant trees, make things out of carbon fiber tha
 
 More Ideas: [Carbon Cycle](https://en.wikipedia.org/wiki/Carbon_cycle)
 
-
+So, carbon from the air (CO_2) becomes diamonds? Or should we say something like "Pounds of CO_2 reduced"?
 
 ## Store
 
