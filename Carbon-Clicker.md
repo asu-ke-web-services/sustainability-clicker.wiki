@@ -15,7 +15,7 @@ A: Starts with Molecules, then Moles, then pounds, etc
 - Carbon Credits - Pay someone else to do this for you.
 - Wear a Carbon Filter Mask - Its either this or stop breathing, people contribute too!
 - Weaponized Mr. Clean scrubby bubbles
-- Magicians - Prest-o Change-o! Turns Carbon into kittens.
+- Magicians - Prest-o Change-o! Turns Carbon into bunnies.
 - Carbon Gun - Shoot that carbon out of the sky into space!
 
 
